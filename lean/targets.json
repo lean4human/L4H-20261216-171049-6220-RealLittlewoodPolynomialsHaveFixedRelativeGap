@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-171049-6220-RealLittlewoodPolynomialsHaveFixedRelativeGap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c9ac67a5c08cc4446346a9ad866f8ccf2084054c7f39c575e9db5807997d0467",
+      "source": {
+        "revision": "3a3077701842e991716536bf78e011106c507a1f",
+        "path": "README.md",
+        "sha256": "310a8bf096f269f499a9c664da91433f243af51773188e3217d8d71273f346d8",
+        "authors": [
+          "Paul Erdős",
+          "D. J. Newman"
+        ],
+        "locator": "Hayman and Lingham, Research Problems in Function Theory, Problem 4.31, printed pp. 81–82, equation (4.6) in its real-sign form. See the related formulation in Problem 4.13, printed p. 75.",
+        "prior_credit": "Hayman and Lingham attribute the real-sign conjecture to Erdős and Newman. Kahane resolved the complex unimodular case. An internal OpenAI model resolved the real-sign case in the September 2026 preprint, Theorem 1.1. The accompanying Lean theorem gives an upper bound at every sufficiently large length for each positive tolerance."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist a real constant $c>0$ and a natural number $n_0$ such that for every integer $n\\ge n_0$ and every real Littlewood polynomial $P$ of degree exactly $n$,\n\n$$\\max_{|z|=1}|P(z)|>(1+c)\\sqrt{n}.$$\n\nThe maximum is taken over the complex unit circle.",
+          "title": "Erdős–Newman conjecture on a fixed relative gap for the maximum modulus of real Littlewood polynomials",
+          "value": "Parseval’s identity gives a lower bound on the maximum modulus from the number of coefficients. The conjecture asks whether requiring real signs forces the maximum to exceed that scale by a fixed proportion."
+        },
+        "zh": {
+          "statement": "存在实常数 $c>0$ 和自然数 $n_0$，使得对每个整数 $n\\ge n_0$ 及每个次数恰为 $n$ 的实系数利特尔伍德多项式 $P$，都有\n\n$$\\max_{|z|=1}|P(z)|>(1+c)\\sqrt{n}.$$\n\n最大值在复平面的单位圆上取。",
+          "title": "埃尔德什–纽曼关于实系数利特尔伍德多项式最大模的固定相对间隙猜想",
+          "value": "帕塞瓦尔恒等式给出由系数项数决定的最大模下界。这个猜想问，要求每个系数为正负一，是否会迫使最大模比这一尺度高出一个固定比例。"
+        }
+      }
+    }
+  }
 }
